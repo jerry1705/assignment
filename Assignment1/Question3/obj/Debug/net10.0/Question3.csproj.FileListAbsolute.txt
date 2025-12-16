@@ -1,0 +1,14 @@
+E:\AllJavaProgrames\Pattern\Assignment1\Question3\bin\Debug\net10.0\Question3.exe
+E:\AllJavaProgrames\Pattern\Assignment1\Question3\bin\Debug\net10.0\Question3.deps.json
+E:\AllJavaProgrames\Pattern\Assignment1\Question3\bin\Debug\net10.0\Question3.runtimeconfig.json
+E:\AllJavaProgrames\Pattern\Assignment1\Question3\bin\Debug\net10.0\Question3.dll
+E:\AllJavaProgrames\Pattern\Assignment1\Question3\bin\Debug\net10.0\Question3.pdb
+E:\AllJavaProgrames\Pattern\Assignment1\Question3\obj\Debug\net10.0\Question3.GeneratedMSBuildEditorConfig.editorconfig
+E:\AllJavaProgrames\Pattern\Assignment1\Question3\obj\Debug\net10.0\Question3.AssemblyInfoInputs.cache
+E:\AllJavaProgrames\Pattern\Assignment1\Question3\obj\Debug\net10.0\Question3.AssemblyInfo.cs
+E:\AllJavaProgrames\Pattern\Assignment1\Question3\obj\Debug\net10.0\Question3.csproj.CoreCompileInputs.cache
+E:\AllJavaProgrames\Pattern\Assignment1\Question3\obj\Debug\net10.0\Question3.dll
+E:\AllJavaProgrames\Pattern\Assignment1\Question3\obj\Debug\net10.0\refint\Question3.dll
+E:\AllJavaProgrames\Pattern\Assignment1\Question3\obj\Debug\net10.0\Question3.pdb
+E:\AllJavaProgrames\Pattern\Assignment1\Question3\obj\Debug\net10.0\Question3.genruntimeconfig.cache
+E:\AllJavaProgrames\Pattern\Assignment1\Question3\obj\Debug\net10.0\ref\Question3.dll
